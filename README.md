@@ -31,6 +31,20 @@ Test your audio files 100% locally in browser RAM via WebAudio API (zero server 
 
 ---
 
+## Platform & DJ Workflow Guides
+
+Step-by-step lossless capture & crate-preparation guides for every major streaming platform and DJ deck:
+
+* **[Beatport to Rekordbox USB Guide](https://streamtoflac.com/beatport-to-rekordbox)** — Prepare 24-bit WAV/AIFF club tracks with automatic BPM, Camelot Key & Rekordbox .XML export.
+* **[Tidal HiRes to 24-Bit FLAC Guide](https://streamtoflac.com/tidal-to-flac)** — Capture 24-bit / 96 kHz studio masters via WASAPI loopback with 1280px cover art.
+* **[Qobuz Hi-Res to FLAC Guide](https://streamtoflac.com/qobuz-to-flac)** — Archival 24-bit / 96 kHz Qobuz capture with full ID3/Vorbis metadata & zero API token breaks.
+* **[Spotify to FLAC / WAV / MP3 Guide](https://streamtoflac.com/spotify-to-flac)** — Lossless driver-level capture with automatic silence splitting & zero account-ban risk.
+* **[SoundCloud to FLAC & AIFF Guide](https://streamtoflac.com/soundcloud-to-flac)** — Save DJ promos, bootlegs, and unreleased edits with automatic track tagging.
+* **[Apple Music to Rekordbox Guide](https://streamtoflac.com/apple-music-to-rekordbox)** & **[Traktor Streaming to USB Guide](https://streamtoflac.com/traktor-streaming-to-usb)** — Export tagged .XML / .NML crates for standalone CDJs.
+* **[24-Bit WAV Sample Ripper for Producers](https://streamtoflac.com/sample-ripper)** — 1-click zero-crossing WAV sampling for Ableton Live, FL Studio, Logic Pro & MPC.
+
+---
+
 ## Official Downloads & SHA-256 Verification (`v1.1.0`)
 
 | Package | Size | Direct Download | SHA-256 Checksum |
